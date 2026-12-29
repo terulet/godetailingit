@@ -1,1 +1,1 @@
-window.GODETAILING_GA4_ID = '';
+window.GODETAILING_GA4_ID = 'G-8097ZE3M2W';
