@@ -5,9 +5,14 @@
   if (new URLSearchParams(location.search).has('boab_qa')) return;
 
   const key = 'godetailing_analytics_consent';
-  const [title, description, accept, reject, preferences, policy, policyUrl] = ['Medición de visitas',
-    'Si aceptas, usamos Google Analytics para saber de dónde vienen las visitas y qué páginas se consultan.',
-    'Aceptar analítica', 'Rechazar analítica', 'Preferencias de analítica', 'Privacidad', '/privacidad/#analitica'];
+  const texts = {
+    es: ["Medición de visitas", "Si aceptas, usamos Google Analytics para saber de dónde vienen las visitas y qué páginas se consultan.", "Aceptar analítica", "Rechazar analítica", "Preferencias de analítica", "Privacidad"],
+    ca: ["Mesura de visites", "Si ho acceptes, fem servir Google Analytics per saber d’on venen les visites i quines pàgines es consulten.", "Accepta l’analítica", "Rebutja l’analítica", "Preferències d’analítica", "Privacitat (en castellà)"],
+    en: ["Visit statistics", "If you accept, we use Google Analytics to see where visits come from and which pages are viewed.", "Accept analytics", "Reject analytics", "Analytics preferences", "Privacy (in Spanish)"],
+    fr: ["Mesure des visites", "Si vous acceptez, nous utilisons Google Analytics pour savoir d’où viennent les visites et quelles pages sont consultées.", "Accepter la mesure", "Refuser la mesure", "Préférences de mesure", "Confidentialité (en espagnol)"]
+  };
+  const [title, description, accept, reject, preferences, policy] = texts[document.documentElement.lang] || texts.es;
+  const policyUrl = '/privacidad/#analitica';
   const consentDuration = 365 * 24 * 60 * 60 * 1000;
   let loaded = false;
   let choice;

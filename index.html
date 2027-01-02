@@ -9,6 +9,11 @@
 <meta name="robots" content="index, follow">
 <meta name="author" content="Go Detailing">
 <link rel="canonical" href="https://godetailing.es/">
+<link rel="alternate" hreflang="es" href="https://godetailing.es/">
+<link rel="alternate" hreflang="ca" href="https://godetailing.es/ca/">
+<link rel="alternate" hreflang="en" href="https://godetailing.es/en/">
+<link rel="alternate" hreflang="fr" href="https://godetailing.es/fr/">
+<link rel="alternate" hreflang="x-default" href="https://godetailing.es/">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#080808">
@@ -82,7 +87,7 @@
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "5.0",
-        "reviewCount": "11",
+        "reviewCount": "14",
         "bestRating": "5",
         "worstRating": "1"
       }
@@ -188,6 +193,12 @@ body::after{content:'';position:fixed;inset:0;background-image:url("data:image/s
 .hamburger span{display:block;width:22px;height:1px;background:var(--pearl);transition:transform .35s var(--ease-out),opacity .3s}
 #drawer{position:fixed;inset:0;z-index:1000;background:var(--black);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;transform:translateY(-100%);transition:transform .55s var(--ease-out)}
 #drawer.open{transform:none}
+.langs{display:flex;gap:1rem}
+@media(max-width:1279px){.nav-links .langs{display:none}}
+@media(max-width:1149px){#nav .nav-links,#nav .nav-wa{display:none}#nav .hamburger{display:flex}}
+#drawer .langs{gap:2rem}
+#drawer .langs a{font-size:1.4rem;color:var(--gold)}
+.zones-note a{color:var(--gold-hi);text-decoration:underline}
 #drawer a{font-family:var(--font-display);font-size:2rem;letter-spacing:.08em;color:var(--pearl);transition:color .3s}
 #drawer a:hover,#drawer a.gold{color:var(--gold)}
 #hero{position:relative;height:100vh;min-height:640px;display:flex;align-items:center;justify-content:flex-start;overflow:hidden}
@@ -599,6 +610,7 @@ footer{background:var(--black);border-top:1px solid rgba(192,154,80,.08);padding
   <a href="#gallery" onclick="closeDrawer()">Galería</a>
   <a href="#zones" onclick="closeDrawer()">Zonas</a>
   <a href="#faq" onclick="closeDrawer()">FAQ</a>
+  <div class="langs"><a href="/ca/" hreflang="ca" lang="ca" aria-label="Català">CA</a><a href="/en/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/fr/" hreflang="fr" lang="fr" aria-label="Français">FR</a></div>
   <a href="https://wa.me/34694270166?text=Hola%2C%20os%20escribo%20desde%20la%20web." class="gold" onclick="closeDrawer()" target="_blank" rel="noopener">Reservar</a>
 </div>
 <nav id="nav" aria-label="Navegación principal">
@@ -615,6 +627,7 @@ footer{background:var(--black);border-top:1px solid rgba(192,154,80,.08);padding
     <li><a href="#gallery">Galería</a></li>
     <li><a href="#zones">Zonas</a></li>
     <li><a href="#faq">FAQ</a></li>
+    <li class="langs"><a href="/ca/" hreflang="ca" lang="ca" aria-label="Català">CA</a><a href="/en/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/fr/" hreflang="fr" lang="fr" aria-label="Français">FR</a></li>
   </ul>
   <a href="https://wa.me/34694270166?text=Hola%2C%20os%20escribo%20desde%20la%20web.%20Quiero%20informaci%C3%B3n%20sobre%20vuestros%20servicios." class="nav-wa" target="_blank" rel="noopener">Reservar</a>
   <button class="hamburger" id="ham" onclick="toggleDrawer()" aria-label="Menú" aria-expanded="false">
@@ -639,7 +652,7 @@ footer{background:var(--black);border-top:1px solid rgba(192,154,80,.08);padding
     <p class="hero-sub">Servicio de detailing premium a domicilio en Roses, Empuriabrava, Figueres y Alt Empordà.</p>
     <div class="hero-rating">
       <span class="hr-stars">★★★★★</span>
-      <span class="hr-text"><b>5,0</b> en Google · +11 clientes en el Alt Empordà</span>
+      <span class="hr-text"><b>5,0</b> en Google · 14 opiniones de clientes</span>
     </div>
     <div class="hero-actions">
       <a href="https://wa.me/34694270166?text=Hola%2C%20os%20escribo%20desde%20la%20web.%20Quiero%20reservar%20un%20servicio%20de%20detailing." class="btn-wa" target="_blank" rel="noopener">
@@ -872,7 +885,7 @@ footer{background:var(--black);border-top:1px solid rgba(192,154,80,.08);padding
         <div class="reviews-score-num">5,0</div>
         <div class="reviews-score-meta">
           <div class="reviews-stars">★★★★★</div>
-          <span>5/5 · 11 opiniones en Google</span>
+          <span>5/5 · 14 opiniones en Google</span>
           <span>Clientes del Alt Empordà</span>
         </div>
       </div>
@@ -916,7 +929,7 @@ footer{background:var(--black);border-top:1px solid rgba(192,154,80,.08);padding
       </div>
     </div>
     <div class="reviews-cta reveal">
-      <a href="https://share.google/LzBWrNWhYs8xKgPCd" target="_blank" rel="noopener">Ver las 11 reseñas en Google <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <a href="https://share.google/LzBWrNWhYs8xKgPCd" target="_blank" rel="noopener">Ver las 14 reseñas en Google <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
     </div>
   </div>
 </section>
@@ -965,6 +978,7 @@ footer{background:var(--black);border-top:1px solid rgba(192,154,80,.08);padding
         <h2 class="section-title" id="zones-heading">DETAILING A DOMICILIO<br><em>DONDE ESTÉS</em></h2>
         <p class="section-body">Go Detailing es un servicio móvil. Nos desplazamos con nuestro equipo hasta tu domicilio, parking, trabajo o segunda residencia.</p>
         <p class="zones-note">Trabajamos principalmente en Roses, Empuriabrava, Figueres y Alt Empordà. Para otras zonas de la Costa Brava, consúltanos por WhatsApp.</p>
+        <p class="zones-note"><a href="/detailing-figueres/">Limpieza de coches y detailing en Figueres</a></p>
       </div>
       <div class="zones-grid reveal">
         <a class="zone-card" href="https://wa.me/34694270166?text=Hola%2C%20os%20escribo%20desde%20la%20web.%20Quiero%20un%20servicio%20de%20detailing%20en%20Roses." target="_blank" rel="noopener">
@@ -1096,6 +1110,7 @@ footer{background:var(--black);border-top:1px solid rgba(192,154,80,.08);padding
   </div>
   <div class="footer-bottom">
     <span class="footer-copy">© 2026 Go Detailing. Todos los derechos reservados. <a href="/privacidad/">Privacidad</a></span>
+    <nav class="footer-copy" aria-label="Idiomas y zonas"><a href="/detailing-figueres/">Detailing en Figueres</a> · <a href="/ca/" hreflang="ca" lang="ca">Català</a> · <a href="/en/" hreflang="en" lang="en">English</a> · <a href="/fr/" hreflang="fr" lang="fr">Français</a></nav>
     <span class="footer-credit">Roses · Empuriabrava · Figueres · Alt Empordà</span>
   </div>
 </footer>
